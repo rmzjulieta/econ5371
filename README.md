@@ -1,5 +1,6 @@
 # Structural Breaks in U.S. Female Labor Force Participation by Age Group
 **Dashboard:** https://rmzjulieta.github.io/econ5371/
+**Paper:** [Paper_Ramirez_Julieta.pdf](paper/Paper_Ramirez_Julieta.pdf)
 
 ## Project description
 
