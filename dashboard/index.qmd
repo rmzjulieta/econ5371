@@ -12,7 +12,7 @@ format:
       - icon: github
         href: https://github.com/rmzjulieta/econ5371
       - icon: file-earmark-text
-        href: https://github.com/rmzjulieta/econ5371/tree/main/paper/Paper_Ramirez_Julieta.pdf
+        href: https://github.com/rmzjulieta/econ5371/blob/main/paper/Paper_Ramirez_Julieta.pdf
 ---
 
 ```{python}
